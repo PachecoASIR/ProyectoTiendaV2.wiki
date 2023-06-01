@@ -10,6 +10,9 @@ La idea del proyecto en un principio era la de crear una aplicación de una tien
 
 En un principio teníamos pensado incluir una **gran cantidad** de elementos en nuestra aplicación pero al final debido a los **problemas** que fueron surgiendo debidos a causas externas, derivados de nuestra falta de conocimientos o bien por falta de tiempo nos fuimos viendo obligados a reducir poco a poco los contenidos. Lo que teníamos pensado incluir en un principio era lo siguiente, los dividiremos en 2 secciones, lo que realmente hemos incluido y lo que no nos fue posible implementar:
 
+![Catalogo](https://github.com/PachecoASIR/ProyectoTiendaV2/assets/92458106/caa3357a-a9ca-46d8-9dee-e4ff4242814a)
+<sub>Vista previa del menú principal del proyecto</sub>
+
 ### IMPLEMENTADO
 
 De cara al **USUARIO** tenemos implementado lo siguiente:
@@ -86,8 +89,6 @@ Para plasmar nuestro proyecto en Java fueron empleadas diferentes librerías tal
 ## CONCLUSIONES
 
 La realización de dicho proyecto nos ha ayudado a ampliar nuestros conocimiento en gran medida a pesar de que el mismo no es perfecto pues tal y como se mencionó anteriormente se han presentado graves problemas a lo largo de su desarrollo. A pesar de ello, fue un proyecto que nos ayudo a ver como es trabajar en equipo en un proyecto de estás características y a aprender a aceptar las diferentes opiniones del resto de compañeros si a la hora de tener que crear un proyecto de dichas características no se tiene una base pactada por un cliente.
-
-![image](https://github.com/PachecoASIR/ProyectoTiendaV2/assets/92458106/c685af91-df29-4084-a434-dad4fd29c6ed)
 
 ## DESARROLLADORES
 
