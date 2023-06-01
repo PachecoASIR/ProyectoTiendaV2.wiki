@@ -6,14 +6,14 @@ Bienvenido a la Wiki de nuestro proyecto, en está Wiki afrontaremos desde temas
 
 La idea del proyecto en un principio era la de crear una aplicación de una tienda en la cual los usuarios podrán navegar entre los diferentes productos disponibles para su futura compra, dicho de otra forma, una **ecommerce**.
 
-## CONTENIDOS
+## OBJETIVOS
 
-En un principio teníamos pensado incluir una **gran cantidad** de elementos en nuestra aplicación pero al final debido a los **problemas** que fueron surgiendo debidos a causas externas, derivados de nuestra falta de conocimientos o bien por falta de tiempo nos fuimos viendo obligados a reducir poco a poco los contenidos. Lo que teníamos pensado incluir en un principio era lo siguiente, los dividiremos en 2 secciones, lo que realmente hemos incluido y lo que no nos fue posible implementar:
+En un principio teníamos pensado incluir una **gran cantidad** de objetivos a cumplir en nuestra aplicación pero al final debido a diversos **problemas** que fueron surgiendo ya fuesen debidos a causas externas, derivados de nuestra falta de conocimientos o bien por falta de tiempo nos fuimos viendo obligados a reducir poco a poco los mismos. Nuestros objetivos en un principio eran los siguientes; los dividiremos en 2 secciones, los que realmente hemos incluido y los que no nos fue posible implementar:
 
 ![Catalogo](https://github.com/PachecoASIR/ProyectoTiendaV2/assets/92458106/caa3357a-a9ca-46d8-9dee-e4ff4242814a)
 <sub>Vista previa del menú principal del proyecto</sub>
 
-### IMPLEMENTADO
+### IMPLEMENTADOS
 
 De cara al **USUARIO** tenemos implementado lo siguiente:
 
