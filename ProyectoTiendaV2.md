@@ -43,7 +43,9 @@ De cara a la **APLICACION** esta también cuenta con las siguientes característ
 * Al realizar una compra poder imprimir una factura por parte del usuario (en desarrollo).
 * Despliegue en Web del proyecto (en desarrollo).
 
-## PROBLEMAS Y SOLUCIONES
+## DESARROLLO
+
+### PROBLEMAS Y SOLUCIONES
 
 Ahora bien, una vez sabéis cual es nuestra idea y las características que presenta la aplicación podremos pensar que porque no está todo implementado si no suena tan difícil, ante esto, la respuesta es sencilla, es imposible o prácticamente imposible crear una aplicación/programa sin que se presenten diversos problemas y esta no fue la excepción pues, surgieron diversos problemas durante el desarrollo del mismo y mientras que unos fue posible solucionarlos, otros están pendientes de su arreglo.
 
@@ -55,11 +57,11 @@ Ahora bien, una vez sabéis cual es nuestra idea y las características que pres
 
 4. Tiempo y conocimientos. La falta de tiempo y de conocimientos avanzados del lenguaje a mermado en gran medida todas las ideas del proyecto y dicho problema se ha visto reflejado en el resultado final del proyecto.
 
-## RECURSOS
+### RECURSOS
 
 Para el desarrollo del proyecto se han empleado diferentes recursos tales como diferente aplicaciones para el desarrollo del mismo o diferentes librerías de Java para ayudar en el funcionamiento del proyecto.
 
-### APLICACIONES
+#### APLICACIONES
 
 En el desarrollo se emplearon las siguientes aplicaciones:
 
@@ -69,7 +71,7 @@ En el desarrollo se emplearon las siguientes aplicaciones:
 * XAMPP
 * Photoshop
 
-### LIBRERIAS
+#### LIBRERIAS
 
 Para plasmar nuestro proyecto en Java fueron empleadas diferentes librerías tales como:
 
