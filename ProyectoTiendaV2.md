@@ -60,7 +60,7 @@ A la hora de desarrollar nuestra aplicación se fueron siguiendo por orden, los 
 
 Ahora bien, una vez sabéis cual es nuestra idea y las características que presenta la aplicación así como cómo fue el desarrollo podremos pensar que porque no está todo implementado si no suena tan difícil, ante esto, la respuesta es sencilla, es imposible o prácticamente imposible crear una aplicación/programa sin que se presenten diversos problemas y esta no fue la excepción pues, surgieron diversos problemas durante el desarrollo del mismo y mientras que unos fue posible solucionarlos, otros están pendientes de su arreglo.
 
-1. Imágenes. Porque poner imágenes fue un problema? Todo se debe al lenguaje empleado pues Java no es un lenguaje diseñado para contar con un interfaz gráfica y por ende subir las imágenes fue toda una odisea. Cual fue la solución a este problema? Subir la primera imagen la cual fue el logo fue todo un quebradero de cabeza pues había que redimensionar la imagen y colocarla en un sitio que tuviese sentido así como colocar la misma como logo así que, para el resto de imágenes, se opto por una sencilla solución la cual fue redimensionar las imágenes mediante una aplicación externa para que al subirlas simplemente el único quebradero de cabeza fuese colocarlas en la venta.
+1. Imágenes. Porque poner imágenes fue un problema? Todo se debe al lenguaje empleado pues Java no es un lenguaje diseñado para contar con un interfaz gráfica y por ende subir las imágenes fue toda una odisea. Cuál fue la solución a este problema? Subir la primera imagen la cual fue el logo fue todo un quebradero de cabeza pues había que redimensionar la imagen y colocarla en un sitio que tuviese sentido así como colocar la misma como logo así que, para el resto de imágenes, se optó por una sencilla solución la cual fue redimensionar las imágenes mediante una aplicación externa para que al subirlas simplemente el único quebradero de cabeza fuese colocarlas en la venta.
 
 2. Redimensionamiento. Una vez colocadas todas las imágenes e interfaces nos encontramos con un pequeño problema, al redimensionar la ventana y ponerla en pantalla completa todo se colocaba como podía y la aplicación dejaba de tener forma. Solución? Bloquear el redimensionamiento con una sencilla línea de código.
 
@@ -68,7 +68,7 @@ Ahora bien, una vez sabéis cual es nuestra idea y las características que pres
 
 4. MVC. La implementación del MVC fue algo que dejamos para el final dado que nos parecía algo muy tedioso de hacer dada la gran cantidad de código que íbamos a tener que reconstruir. Finalmente con algo de tiempo y esfuerzo acabamos implementándolo.
 
-5. Tiempo y conocimientos. La falta de tiempo y de conocimientos avanzados del lenguaje a mermado en gran medida todas las ideas del proyecto y dicho problema se ha visto reflejado en el resultado final del proyecto.
+5. Tiempo y conocimientos. La falta de tiempo y de conocimientos avanzados del lenguaje ha mermado en gran medida todas las ideas del proyecto y dicho problema se ha visto reflejado en el resultado final del proyecto.
 
 ### RECURSOS
 
