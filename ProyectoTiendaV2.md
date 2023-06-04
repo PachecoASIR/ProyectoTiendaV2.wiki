@@ -55,7 +55,9 @@ Ahora bien, una vez sabéis cual es nuestra idea y las características que pres
 
 3. Cifrado Hash. Al tener la intención de subir el proyecto a la web optamos por tener un extra de seguridad y cifrar la base de datos mediante un hash, el problema? Fuimos capaces de cifrar la base de datos pero no de descifrarla. Actualmente aún estamos trabajando en su solución.
 
-4. Tiempo y conocimientos. La falta de tiempo y de conocimientos avanzados del lenguaje a mermado en gran medida todas las ideas del proyecto y dicho problema se ha visto reflejado en el resultado final del proyecto.
+4. MVC. La implementación del MVC fue algo que dejamos para el final dado que nos parecía algo muy tedioso de hacer dada la gran cantidad de código que íbamos a tener que reconstruir. Finalmente con algo de tiempo y esfuerzo acabamos implementándolo.
+
+5. Tiempo y conocimientos. La falta de tiempo y de conocimientos avanzados del lenguaje a mermado en gran medida todas las ideas del proyecto y dicho problema se ha visto reflejado en el resultado final del proyecto.
 
 ### RECURSOS
 
