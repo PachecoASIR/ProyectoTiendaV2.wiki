@@ -45,9 +45,20 @@ De cara a la **APLICACION** esta también cuenta con las siguientes característ
 
 ## DESARROLLO
 
+A la hora de desarrollar nuestra aplicación se fueron siguiendo por orden, los siguientes pasos:
+
+1. Pseudocódigo. El primer paso antes de comenzar a realizar nada fue la creación de un sencillo pseudocódigo para hacernos a la idea de todo lo que íbamos a tener que llevar a cabo.
+
+2. El siguiente paso después de la creación de nuestro pseudocódigo fue comenzar ya con la creación del código y el primer paso para llegar a nuestro objetivo final era la forma en la que los usuarios iban a poder interactuar con nuestra aplicación la cual, no iban a poder utilizar sin tener una cuenta registrada en la base de datos y es por ello que nuestro primer paso no fue otro que, la creación del código necesario para que un usuario pudiera crearse dicha cuenta.
+
+3. Una vez nuestros usuarios ya podían crear sus cuentas el siguiente paso no era otro que el crear una interfaz con varios productos con los que pudiesen interactuar pues, como vas a tener una tienda sin productos. A partir de aquí comenzamos con la creación de nuestro catálogo y todas sus funcionalidades que fueron surgiendo durante el desarrollo de la aplicación.
+
+4. Una vez teníamos toda nuestra base creado, decidimos crear una v2 de nuestro proyecto donde decidimos implementar el MVC que no habíamos decidido implementar de primeras así como la corrección de una gran cantidad de pequeños errores que se produjeron en los testeos de la aplicación.
+
+
 ### PROBLEMAS Y SOLUCIONES
 
-Ahora bien, una vez sabéis cual es nuestra idea y las características que presenta la aplicación podremos pensar que porque no está todo implementado si no suena tan difícil, ante esto, la respuesta es sencilla, es imposible o prácticamente imposible crear una aplicación/programa sin que se presenten diversos problemas y esta no fue la excepción pues, surgieron diversos problemas durante el desarrollo del mismo y mientras que unos fue posible solucionarlos, otros están pendientes de su arreglo.
+Ahora bien, una vez sabéis cual es nuestra idea y las características que presenta la aplicación así como cómo fue el desarrollo podremos pensar que porque no está todo implementado si no suena tan difícil, ante esto, la respuesta es sencilla, es imposible o prácticamente imposible crear una aplicación/programa sin que se presenten diversos problemas y esta no fue la excepción pues, surgieron diversos problemas durante el desarrollo del mismo y mientras que unos fue posible solucionarlos, otros están pendientes de su arreglo.
 
 1. Imágenes. Porque poner imágenes fue un problema? Todo se debe al lenguaje empleado pues Java no es un lenguaje diseñado para contar con un interfaz gráfica y por ende subir las imágenes fue toda una odisea. Cual fue la solución a este problema? Subir la primera imagen la cual fue el logo fue todo un quebradero de cabeza pues había que redimensionar la imagen y colocarla en un sitio que tuviese sentido así como colocar la misma como logo así que, para el resto de imágenes, se opto por una sencilla solución la cual fue redimensionar las imágenes mediante una aplicación externa para que al subirlas simplemente el único quebradero de cabeza fuese colocarlas en la venta.
 
