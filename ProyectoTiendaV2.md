@@ -53,18 +53,17 @@ A la hora de desarrollar nuestra aplicación se fueron siguiendo por orden, los 
 
 3. Una vez nuestros usuarios ya podían crear sus cuentas el siguiente paso no era otro que el crear una interfaz con varios productos con los que pudiesen interactuar pues, como vas a tener una tienda sin productos. A partir de aquí comenzamos con la creación de nuestro catálogo y todas sus funcionalidades que fueron surgiendo durante el desarrollo de la aplicación.
 
-4. Una vez teníamos toda nuestra base creado, decidimos crear una v2 de nuestro proyecto donde decidimos implementar el MVC que no habíamos decidido implementar de primeras así como la corrección de una gran cantidad de pequeños errores que se produjeron en los testeos de la aplicación.
-
+4. Una vez teníamos toda nuestra base creada, decidimos crear una v2 de nuestro proyecto donde decidimos implementar el MVC que no habíamos decidido implementar de primeras así como la corrección de una gran cantidad de pequeños errores que se produjeron en los testeos de la aplicación.
 
 ### PROBLEMAS Y SOLUCIONES
 
 Ahora bien, una vez sabéis cual es nuestra idea y las características que presenta la aplicación así como cómo fue el desarrollo podremos pensar que porque no está todo implementado si no suena tan difícil, ante esto, la respuesta es sencilla, es imposible o prácticamente imposible crear una aplicación/programa sin que se presenten diversos problemas y esta no fue la excepción pues, surgieron diversos problemas durante el desarrollo del mismo y mientras que unos fue posible solucionarlos, otros están pendientes de su arreglo.
 
-1. Imágenes. Porque poner imágenes fue un problema? Todo se debe al lenguaje empleado pues Java no es un lenguaje diseñado para contar con un interfaz gráfica y por ende subir las imágenes fue toda una odisea. Cuál fue la solución a este problema? Subir la primera imagen la cual fue el logo fue todo un quebradero de cabeza pues había que redimensionar la imagen y colocarla en un sitio que tuviese sentido así como colocar la misma como logo así que, para el resto de imágenes, se optó por una sencilla solución la cual fue redimensionar las imágenes mediante una aplicación externa para que al subirlas simplemente el único quebradero de cabeza fuese colocarlas en la venta.
+1. Imágenes. Porque poner imágenes fue un problema? Todo se debe al lenguaje empleado pues Java no es un lenguaje diseñado para contar con un interfaz gráfica y por ende subir las imágenes fue toda una odisea. ¿Cuál fue la solución a este problema? Subir la primera imagen la cual fue el logo fue todo un quebradero de cabeza pues había que redimensionar la imagen y colocarla en un sitio que tuviese sentido así como colocar la misma como logo así que, para el resto de imágenes, se optó por una sencilla solución la cual fue redimensionar las imágenes mediante una aplicación externa para que al subirlas simplemente el único quebradero de cabeza fuese colocarlas en la venta.
 
 2. Redimensionamiento. Una vez colocadas todas las imágenes e interfaces nos encontramos con un pequeño problema, al redimensionar la ventana y ponerla en pantalla completa todo se colocaba como podía y la aplicación dejaba de tener forma. Solución? Bloquear el redimensionamiento con una sencilla línea de código.
 
-3. Cifrado Hash. Al tener la intención de subir el proyecto a la web optamos por tener un extra de seguridad y cifrar la base de datos mediante un hash, el problema? Fuimos capaces de cifrar la base de datos pero no de descifrarla. Actualmente aún estamos trabajando en su solución.
+3. Cifrado Hash. Al tener la intención de subir el proyecto a la web optamos por tener un extra de seguridad y cifrar la base de datos mediante un hash, el problema? Fuimos capaces de cifrar la base de datos pero no de descifrar. Actualmente aún estamos trabajando en su solución.
 
 4. MVC. La implementación del MVC fue algo que dejamos para el final dado que nos parecía algo muy tedioso de hacer dada la gran cantidad de código que íbamos a tener que reconstruir. Finalmente con algo de tiempo y esfuerzo acabamos implementándolo.
 
@@ -103,7 +102,7 @@ Para plasmar nuestro proyecto en Java fueron empleadas diferentes librerías tal
 
 ## CONCLUSIONES
 
-La realización de dicho proyecto nos ha ayudado a ampliar nuestros conocimiento en gran medida a pesar de que el mismo no es perfecto pues tal y como se mencionó anteriormente se han presentado graves problemas a lo largo de su desarrollo. A pesar de ello, fue un proyecto que nos ayudo a ver como es trabajar en equipo en un proyecto de estás características y a aprender a aceptar las diferentes opiniones del resto de compañeros si a la hora de tener que crear un proyecto de dichas características no se tiene una base pactada por un cliente.
+La realización de dicho proyecto nos ha ayudado a ampliar nuestros conocimientos en gran medida a pesar de que el mismo no es perfecto pues tal y como se mencionó anteriormente se han presentado graves problemas a lo largo de su desarrollo. A pesar de ello, fue un proyecto que nos ayudó a ver cómo es trabajar en equipo en un proyecto de estás características y a aprender a aceptar las diferentes opiniones del resto de compañeros si a la hora de tener que crear un proyecto de dichas características no se tiene una base pactada por un cliente.
 
 ## DESARROLLADORES
 
