@@ -295,4 +295,4 @@ Esta sería la V1 del diagrama de clases, puede presentar errores pero no se pud
     controlador --> Tarjeta
     controlador --> Completado
 
-### DIAGRAMA DE FLUJO
+### DIAGRAMA DE SECUENCIA
