@@ -10,7 +10,6 @@ En esta página de la Wiki subimos el código fuente de lo que sería la v1 de n
 
 ### DIAGRAMA DE CLASES
 
-classDiagram
     class controlador {
         <<Controlador>>
         - met: metodos
