@@ -10,6 +10,8 @@ En esta página de la Wiki subimos el código fuente de lo que sería la v1 de n
 
 ### DIAGRAMA DE CLASES
 
+Esta sería la V1 del diagrama de clases, puede presentar errores pero no se pudo comprar su funcionamiento.
+
     class controlador {
         <<Controlador>>
         - met: metodos
@@ -292,3 +294,5 @@ En esta página de la Wiki subimos el código fuente de lo que sería la v1 de n
     controlador --> Paypal
     controlador --> Tarjeta
     controlador --> Completado
+
+### DIAGRAMA DE FLUJO
