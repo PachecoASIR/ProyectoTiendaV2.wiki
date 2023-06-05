@@ -251,3 +251,44 @@ En esta página de la Wiki subimos el código fuente de lo que sería la v1 de n
     class usuario {
         - email: String
         - password: String
+        - nombre: String
+        - apellido: String
+        - direccion: String
+
+        + usuario()
+        + getEmail(): String
+        + getPassword(): String
+        + getNombre(): String
+        + getApellido(): String
+        + getDireccion(): String
+        + setEmail(email: String): void
+        + setPassword(password: String): void
+        + setNombre(nombre: String): void
+        + setApellido(apellido: String): void
+        + setDireccion(direccion: String): void
+    }
+
+    controlador --> usuario
+    controlador --> Login
+    controlador --> Registro
+    controlador --> CatalogoNoSesion
+    controlador --> CatalogoNoSesion2
+    controlador --> CatalogoEstilo
+    controlador --> CatalogoEstilo2
+    controlador --> Perfil
+    controlador --> Amazon
+    controlador --> Anillo
+    controlador --> Casio
+    controlador --> Caña
+    controlador --> Chanel
+    controlador --> Iphone
+    controlador --> Nokia
+    controlador --> PS5
+    controlador --> Pendientes
+    controlador --> Rolex
+    controlador --> Volante
+    controlador --> XBOX
+    controlador --> Direccion
+    controlador --> Paypal
+    controlador --> Tarjeta
+    controlador --> Completado
