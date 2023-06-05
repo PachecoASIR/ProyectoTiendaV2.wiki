@@ -10,7 +10,6 @@ En esta página de la Wiki subimos el código fuente de lo que sería la v1 de n
 
 ### DIAGRAMA DE CLASES
 
-```mermaid
 classDiagram
     class controlador {
         <<Controlador>>
@@ -253,4 +252,3 @@ classDiagram
     class usuario {
         - email: String
         - password: String
-```
