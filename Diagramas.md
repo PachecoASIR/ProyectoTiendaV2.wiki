@@ -296,3 +296,21 @@ Esta sería la V1 del diagrama de clases, puede presentar errores pero no se pud
     controlador --> Completado
 
 ### DIAGRAMA DE SECUENCIA
+
+    participant CatalogoNoSesion
+    participant Usuario
+    participant Login
+    participant CatalogoEstilo
+
+    Usuario->>CatalogoNoSesion: Iniciar sesión
+    CatalogoNoSesion-->>Login: Permiso Concedido
+    Login->>CatalogoEstilo: Realizar solicitud
+
+    alt Solicitud fallida
+        Login-->>Usuario: Procesando solicitud
+        Usuario-->>Login: Confirmar acción
+        Login-->>Usuario: Acción fallida (Cuenta Inexistente)
+        Usuario->>Login: Registrar usuario
+        Login-->>Usuario: Solicitud completada
+    end
+    Login->>CatalogoEstilo: Permiso concedido
